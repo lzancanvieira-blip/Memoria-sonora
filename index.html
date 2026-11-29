@@ -80,7 +80,7 @@ button{cursor:pointer}
    const osc=ctx.createOscillator(),gain=ctx.createGain();
    osc.type="sine";osc.frequency.value=frequencies[n];
    gain.gain.setValueAtTime(.0001,ctx.currentTime);
-   gain.gain.exponentialRampToValueAtTime(.35,ctx.currentTime+.025);
+   gain.gain.exponentialRampToValueAtTime(.55,ctx.currentTime+.025);
    gain.gain.exponentialRampToValueAtTime(.0001,ctx.currentTime+duration/1000);
    osc.connect(gain);gain.connect(ctx.destination);osc.start();osc.stop(ctx.currentTime+duration/1000+.03);
   }catch(e){message("Seu navegador não conseguiu tocar o áudio.");}
